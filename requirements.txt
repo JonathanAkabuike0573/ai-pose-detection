@@ -1,0 +1,4 @@
+pycoral
+tflite-runtime
+opencv-python
+Pillow

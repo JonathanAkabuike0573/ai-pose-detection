@@ -28,7 +28,7 @@ The version in this repo (`src/movenet_pose_estimation.py`) implements the core 
 ## Hardware
 
 - Webcam
-- Google Coral USB Accelerator (Edge TPU)
+- Google Coral USB Accelerator (Edge TPU) — offloads MoveNet inference from the Pi's CPU, boosting both FPS and pose-tracking accuracy over running the model on-CPU
 - Raspberry Pi
 - Raspberry Pi Sense HAT (v2.0 — LED matrix output)
 

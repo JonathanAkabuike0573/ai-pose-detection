@@ -49,7 +49,6 @@ ai-pose-detection/
 ├── models/
 │   └── movenet_single_pose_lightning_ptq_edgetpu.tflite
 ├── assets/
-│   ├── demo.mp4
 │   └── screenshot.png
 └── requirements.txt
 ```

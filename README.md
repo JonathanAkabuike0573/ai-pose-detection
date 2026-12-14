@@ -6,7 +6,7 @@ A real-time human pose detection and workout-tracking system built for **CENG260
 
 ## Demo
 
-[Watch the demo video](assets/demo.mp4)
+[Watch the demo video on YouTube](https://youtube.com/shorts/6QakjgiSpf8)
 
 ![Pose detection running live](assets/screenshot.png)
 
